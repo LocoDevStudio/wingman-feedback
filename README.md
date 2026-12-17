@@ -1,14 +1,37 @@
-# Wingman feedback
+# Wingman: AI copilot and MCP server for Unreal Engine
 
-This is the public place to report what Wingman can't do yet, what broke, and what you'd like it to do next.
-[Wingman](https://ai.locodev.dev) is an AI copilot for Unreal Engine by LocoDev. Its source code is private; this
-repository holds reports and discussion only.
+[Wingman](https://ai.locodev.dev) is an AI copilot plugin for Unreal Engine by LocoDev. You chat with it in a panel
+inside the editor, and it builds and edits Blueprints, materials, levels, Niagara, animation, UI and more in your
+open project. Outside AI apps (Claude Code, Codex, Cursor and others) can drive the same tools over MCP.
 
-Use it wherever you hit the problem: in the Wingman panel inside Unreal, or in an outside AI app (Claude Code,
-Codex, Cursor and others) that talks to Wingman over MCP. AI agents can file reports here too, as long as they
-follow the privacy rules below.
+This repository is the public place for bug reports, tool limits and feature ideas. Wingman's source code is
+private and isn't here.
+
+## At a glance
+
+- **Tools:** 173 tools with over 600 operations and over 1,100 actions on Unreal Engine 5.8 and 5.9 (169 tools
+  and over 450 operations on 4.27). An outside MCP app gets 168 of them; 5 run only in Wingman's own panel. Counted in Wingman 0.23.1.
+  [All tools](https://ai.locodev.dev/docs/tools)
+- **Engines:** Unreal Engine 4.27 and 5.0 to 5.9, on Windows 10 or 11 (64-bit).
+- **Safety:** [Ask first](https://ai.locodev.dev/docs/features#approval) asks Yes or No before every tool that
+  changes your project, [Read only](https://ai.locodev.dev/docs/features#read-only) lets it look without changing anything, and
+  [Undo this turn](https://ai.locodev.dev/docs/features#undo) puts back every file one answer changed.
+- **Price:** free for 100 uses a month. [Free and Premium](https://ai.locodev.dev/pricing)
+- **Install:** in PowerShell:
+
+  ```powershell
+  irm https://ai.locodev.dev/install.ps1 | iex
+  ```
+
+  [One-line install guide](https://ai.locodev.dev/docs/getting-started/one-line) or
+  [download page](https://ai.locodev.dev/download)
+- **Use it from an MCP app:** [Unreal Engine MCP server](https://ai.locodev.dev/unreal-engine-mcp-server)
+- **Docs:** [ai.locodev.dev/docs](https://ai.locodev.dev/docs), [facts page](https://ai.locodev.dev/docs/facts)
 
 ## How to report
+
+Use it wherever you hit the problem: in the Wingman panel inside Unreal, or in an outside AI app that talks to
+Wingman over MCP. AI agents can file reports here too, as long as they follow the privacy rules below.
 
 Open a [new issue](../../issues/new/choose) and pick a form:
 
