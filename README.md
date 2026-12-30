@@ -9,8 +9,8 @@ private and isn't here.
 
 ## At a glance
 
-- **Tools:** 173 tools with over 600 operations and over 1,100 actions on Unreal Engine 5.8 and 5.9 (169 tools
-  and over 450 operations on 4.27). An outside MCP app gets 168 of them; 5 run only in Wingman's own panel. Counted in Wingman 0.23.1.
+- **Tools:** 1,360 tools with over 3,100 operations and over 3,300 actions on Unreal Engine 5.8 and 5.9 (1,179 tools
+  and over 2,700 operations on 4.27). An outside MCP app gets 1,354 of them; 6 run only in Wingman's own panel. Counted in Wingman 0.23.2.
   [All tools](https://ai.locodev.dev/docs/tools)
 - **Engines:** Unreal Engine 4.27 and 5.0 to 5.9, on Windows 10 or 11 (64-bit).
 - **Safety:** [Ask first](https://ai.locodev.dev/docs/features#approval) asks Yes or No before every tool that
